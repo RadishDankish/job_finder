@@ -1,0 +1,77 @@
+{
+ "_comment": "Facts from the resume that a PDF parser cannot split up reliably. The website's Profile page and outreach messages use them. Skills are not listed here: they are read from data/resume.pdf. Update this file when the resume changes, then run a sync. Items you add or delete on the Profile page are kept.",
+ "resume_file": "resume_all_in_one.pdf",
+ "name": "Danish Nazib Ansari",
+ "university": "Indraprastha Institute of Information Technology, Delhi (IIIT-Delhi)",
+ "degree": "B.Tech in Computer Science and Biosciences",
+ "graduationYear": 2027,
+ "cgpa": "8.72",
+ "extraSkills": ["DeepFace", "ArcFace"],
+ "projects": [
+  {
+   "title": "Multi-Agent Equity Research & Evaluation System",
+   "techStack": ["LangGraph", "RAG", "MCP", "FastAPI", "React", "DeBERTa NLI"],
+   "description": "12-agent LangGraph pipeline with bull-vs-bear debate that writes cited Buy/Hold/Sell reports from SEC filings and market data. Claims are checked with an NLI model over hybrid BM25 + vector retrieval, and 120 historical cases were benchmarked with walk-forward validation."
+  },
+  {
+   "title": "Job Discovery Platform",
+   "techStack": ["Python", "SQLite", "MongoDB", "Express.js", "React", "Node.js"],
+   "description": "Python ingestion pipeline over the public APIs of 10 applicant tracking systems, a SQLite state machine for new, updated and expired postings, and a MERN dashboard that ranks jobs by a 0-100 fit score."
+  },
+  {
+   "title": "Diffusion-Based Electric Field Prediction (IIIT-Delhi research)",
+   "techStack": ["Python", "PyTorch", "Diffusion Models"],
+   "description": "Developing a conditional diffusion model that predicts 3D electric fields from peripheral nerve anatomy and magnetic coil configurations, evaluated against EM-solver ground truth."
+  },
+  {
+   "title": "Large-Scale Model of the Retina (IIIT-Delhi research)",
+   "techStack": ["Python", "PyTorch", "CNN"],
+   "description": "CNNs with dilated convolutions and skip connections that predict retinal firing rates. Improved prediction correlation from 0.744 to 0.770, closing 68% of the gap to the 0.780 ceiling."
+  },
+  {
+   "title": "Computer Vision Pipeline for Age Prediction (IIIT-Delhi)",
+   "techStack": ["YOLOv8", "OpenCV", "DeepFace", "ArcFace", "FAISS", "PostgreSQL"],
+   "description": "Developing an end-to-end facial recognition pipeline with FAISS similarity search over ArcFace embeddings and PostgreSQL image storage."
+  },
+  {
+   "title": "Image to LaTeX OCR",
+   "techStack": ["PyTorch", "CNN", "LSTM", "Attention"],
+   "description": "6.6M-parameter CNN encoder and LSTM decoder with coverage-based attention and beam search. 80.4 BLEU-4 and 38.8% exact match on the im2latex-100k test set."
+  },
+  {
+   "title": "Research Agent",
+   "techStack": ["LangGraph", "Multi-Agent Systems", "Generative AI"],
+   "description": "Orchestrator with three specialised agents for paper retrieval and summaries, code implementation and video scripting, with human-in-the-loop checkpoints and LLM-as-judge retries."
+  },
+  {
+   "title": "Auction Platform",
+   "techStack": ["MongoDB", "Express.js", "React", "Node.js", "Socket.IO", "JWT"],
+   "description": "Full-stack MERN auction platform with real-time bidding over Socket.IO, JWT and email OTP login, and atomic MongoDB updates that resolve concurrent bids."
+  },
+  {
+   "title": "Research Paper Digest Agent",
+   "techStack": ["Python", "LLMs", "GitHub Actions"],
+   "description": "Finds papers from 116 peer-reviewed venues via OpenAlex, OpenReview and Semantic Scholar, ranks them with a feedback loop and sends daily LLM-written analyses. Runs on GitHub Actions with 62 unit tests."
+  }
+ ],
+ "resumeVariants": [
+  {
+   "name": "All-in-one resume",
+   "targetRole": "SDE, AI / ML and GenAI roles",
+   "skills": [],
+   "isDefault": true
+  },
+  {
+   "name": "AI / ML & GenAI focus",
+   "targetRole": "ML Engineer / AI Engineer / Research Intern",
+   "skills": ["Python", "C++", "PyTorch", "Scikit-learn", "Hugging Face", "LangChain", "LangGraph", "RAG", "MCP", "Generative AI", "Agentic AI", "Machine Learning", "Deep Learning", "Computer Vision", "OpenCV", "FAISS", "ChromaDB", "NumPy", "Pandas", "SQL", "FastAPI"],
+   "isDefault": false
+  },
+  {
+   "name": "Full-stack & SDE focus",
+   "targetRole": "SDE / Backend / Full-Stack Engineer",
+   "skills": ["JavaScript", "Python", "C++", "SQL", "React", "Node.js", "Express.js", "FastAPI", "REST APIs", "Socket.IO", "JWT", "MongoDB", "PostgreSQL", "SQLite", "Git", "GitHub Actions", "Data Structures", "Algorithms"],
+   "isDefault": false
+  }
+ ]
+}

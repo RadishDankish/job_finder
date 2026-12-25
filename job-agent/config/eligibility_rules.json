@@ -1,0 +1,21 @@
+{
+ "_comment": "Shared eligibility rules (can this person apply at all?) used by BOTH src/matching/eligibility.py and server/services/jobFilter.js. Case-insensitive regexes valid in Python and JavaScript. {Y} is replaced by `years`. Group 1 of the batch patterns = the graduation years.",
+ "years": "20(?:2[4-9]|30)(?!\\d)(?:\\s*(?:/|-|–|—|,|&|or|and|to|through|until)\\s*(?:(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.?\\s+)?(?:20(?:2[4-9]|30)|2[4-9])(?!\\d))*",
+ "batch": [
+  "(?<!\\d)({Y})\\s*(?:(?:undergraduate|engineering|b\\.?\\s?tech|b\\.?e\\.?|university|college|new|campus|passing|pass)\\s+){0,3}(?:batch|grad(?:uate)?s?|graduating|graduation|pass(?:ed|ing)?[\\s-]?outs?|campus|freshers?)\\b",
+  "\\b(?:graduat(?:e|es|ed|ing|ion)|grads?|batch|pass(?:ing|ed)?[\\s-]?out|class\\s+of|degree\\s+completion)\\b(?:(?!summer|winter|intern|founded|copyright)[^.\\n;0-9]){0,45}?({Y})"
+ ],
+ "batch_or_later": "^\\s*(?:or|and|&)?\\s*(?:later|onwards?|beyond|after)\\b",
+ "batch_or_earlier": "^\\s*(?:or|and|&)?\\s*(?:earlier|before|prior)\\b",
+ "optional_section": "\\n[^\\n]{0,40}\\b(?:preferred\\s+(?:qualifications?|skills?|experience|requirements?)|nice[\\s-]to[\\s-]haves?|good[\\s-]to[\\s-]haves?|bonus\\s+points?)\\b",
+ "optional_line": "\\b(?:prefer(?:red|ably)?|a\\s+plus|bonus|nice\\s+to\\s+have|good\\s+to\\s+have|desirable|desired|ideally|advantage(?:ous)?)\\b",
+ "advanced_degree": "\\b(?:ph\\.?\\s?d|doctora(?:l|te)|post[\\s-]?doc(?:toral)?|m\\.?\\s?tech|mba|masters|master['’]?s?\\s+(?:degree|of|or|in|and|student)|master['’]s|ms\\s*(?:/|or)\\s*ph\\.?\\s?d)\\b",
+ "mba_students_only": "\\b(?:enrolled|pursuing|student|candidate)\\b.*\\bmba\\b|\\bmba\\s+(?:students?|candidates?)\\b",
+ "undergrad_ok": "\\b(?:bachelor|b\\.?\\s?tech|btech|undergrad|b\\.\\s?e\\b|be\\s*/\\s*b|b\\.?\\s?sc\\b|b\\.\\s?s\\b|bs\\s*(?:/|,|or|and|in|degree)|ba\\s*/\\s*bs|(?:any|all)\\s+degrees?|final[\\s-]year|college\\s+degree|university\\s+degree|new\\s+college\\s+grad)",
+ "research_track": "\\b(?:(?:applied|research|ai|ml|machine\\s+learning|deep\\s+learning)\\s*(?:/\\s*(?:ai|ml)\\s*)?(?:scientist|researcher)|researcher|research\\s+fellow)\\b",
+ "experienced_wording": "\\b(?:extensive\\s+(?:years|[a-z/-]*\\s*experience)|(?:deep|strong|significant|substantial)\\s+(?:hands[\\s-]on|industry|professional|production)\\s+(?:[a-z/-]+\\s+){0,2}experience|(?:years|decade)\\s+of\\s+(?:hands[\\s-]on|industry|professional|relevant|proven)|proven\\s+track\\s+record|track\\s+record\\s+of|mentor(?:ing)?\\s+(?:\\w+\\s+){0,2}(?:engineers|developers|team\\s+members|juniors?)|(?:strategic\\s+)?architectural\\s+decisions|seasoned)\\b",
+ "bachelor_years": "\\b(?:bachelor(?:['’]?s)?|b\\.?\\s?tech|b\\.\\s?e\\b|b\\.?\\s?s\\b)\\b(?:(?!\\b(?:master(?:['’]?s)?|m\\.?\\s?tech|m\\.\\s?e\\b|m\\.?\\s?s\\b|ph\\.?\\s?d|doctorate|mba)|\\d)[^;•]){0,160}?(\\d{1,2})\\s*(?:\\+|plus)?\\s*(?:(?:-|–|—|to)\\s*\\d{1,2}\\s*\\+?\\s*)?(?:years?|yrs?)\\b",
+ "higher_degree_years": "\\b(?:master(?:['’]?s)?|m\\.?\\s?tech|m\\.\\s?e\\b|m\\.?\\s?s\\b|ph\\.?\\s?d|doctorate|mba)\\b(?:(?!\\b(?:bachelor(?:['’]?s)?|b\\.?\\s?tech|b\\.\\s?e\\b|b\\.?\\s?s\\b)|\\d)[^;•]){0,160}?(\\d{1,2})\\s*(?:\\+|plus)?\\s*(?:(?:-|–|—|to)\\s*\\d{1,2}\\s*\\+?\\s*)?(?:years?|yrs?)\\b",
+ "advanced_must": "\\bmust\\s+(?:have|hold|be)\\b.*\\b(?:master['’]?s?\\s+degree|ph\\.?\\s?d)|\\brecent\\s+graduate\\s*\\(\\s*masters?\\s*\\)",
+ "stated_minimum": "\\bminimum\\s+(\\d{1,2})(?:\\.\\d+)?\\s*year(?:s|\\(s\\))?\\s+of\\s+experience\\s+is\\s+required"
+}

@@ -1,0 +1,13 @@
+title,company,location,description,expected
+Machine Learning Intern,NVIDIA,"Bangalore, India","Python PyTorch deep learning machine learning internship for students",relevant
+AI Research Intern,CompanyB,"Remote - India","Deep learning research internship Python LLM",relevant
+Applied Scientist Intern,Amazon,"Bangalore, India","Machine learning applied science internship Python statistics",relevant
+Software Engineer Intern,Microsoft,"Hyderabad, India","Software development C++ Python backend internship",relevant
+ML Engineer,Google,"Bengaluru, Karnataka, India","Machine learning platform Python Kubernetes",relevant
+Frontend Intern,CompanyA,"Bangalore, India","React CSS HTML frontend internship",not_relevant
+HR Intern,CompanyC,"Mumbai, India","Human resources recruiting internship",not_relevant
+Marketing Intern,CompanyD,"Delhi, India","Social media marketing SEO internship",not_relevant
+Finance Analyst,CompanyE,"Mumbai, India","Accounting finance audit analyst",not_relevant
+Sales Manager,CompanyF,"London, UK","Enterprise sales account executive",not_relevant
+Machine Learning Intern,CompanyG,"London, United Kingdom","Python PyTorch machine learning internship",not_relevant
+Legal Counsel,CompanyH,"Bangalore, India","Corporate law contracts counsel",not_relevant

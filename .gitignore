@@ -1,0 +1,25 @@
+# dependencies and build output
+node_modules/
+client/dist/
+
+# Python caches
+__pycache__/
+.pytest_cache/
+
+# secrets
+.env
+server/.env
+job-agent/.env
+
+# generated data (rebuilt by running the agent)
+job-agent/data/jobs.db
+job-agent/data/.agent.lock
+job-agent/data/backups/
+job-agent/output/
+job-agent/data/.last_sync
+
+# personal files: keep these on this PC only
+job-agent/data/resume.pdf
+job-agent/data/companies.xlsx
+data.csv
+.claude/settings.local.json

@@ -1,0 +1,150 @@
+{
+ "_comment": "Expected decisions from config/eligibility_rules.json for a 2027 graduate. Checked by tests/test_eligibility.py AND server/tests/jobFilter.test.js.",
+ "graduation_year": 2027,
+ "prefs": {
+  "skip": {
+   "companies": [
+    "Jane Street",
+    "Jump Trading",
+    "IMC",
+    "D.E. Shaw"
+   ],
+   "title_words": [
+    "quant",
+    "quantitative",
+    "trader",
+    "trading"
+   ]
+  }
+ },
+ "batch": [
+  {
+   "title": "Software Engineer Intern - 2027 batch",
+   "text": "",
+   "expected": "match"
+  },
+  {
+   "title": "SDE Intern",
+   "text": "Open to students graduating in 2027.",
+   "expected": "match"
+  },
+  {
+   "title": "SDE Intern",
+   "text": "Eligibility: 2026/2027 batch, B.Tech CS.",
+   "expected": "match"
+  },
+  {
+   "title": "SDE",
+   "text": "Eligible batch: 2026 only.",
+   "expected": "miss"
+  },
+  {
+   "title": "Software Engineer",
+   "text": "Founded in 2027, we have 20 offices.",
+   "expected": null
+  },
+  {
+   "title": "Software Engineer",
+   "text": "Python and SQL.",
+   "expected": null
+  }
+ ],
+ "degree": [
+  {
+   "text": "Currently pursuing a PhD in Computer Science or a related field.",
+   "expected": true
+  },
+  {
+   "text": "Bachelor's or Master's degree in Computer Science.",
+   "expected": false
+  },
+  {
+   "text": "Must have a Master's degree in Computer Science.",
+   "expected": true
+  },
+  {
+   "text": "B.Tech in Computer Science.\nPreferred: PhD in machine learning.",
+   "expected": false
+  },
+  {
+   "text": "Python, SQL and good communication.",
+   "expected": false
+  },
+  {
+   "text": "Python.\nPreferred Qualifications:\nMust have graduated within the past 12 months, or will be graduating by Spring 2027, with a Master’s degree in Computer Science.",
+   "expected": true
+  },
+  {
+   "text": "Must have a Bachelor's or Master's degree in Computer Science.",
+   "expected": false
+  }
+ ],
+ "skip": [
+  {
+   "company": "Jane Street",
+   "title": "Software Engineer",
+   "expected": true
+  },
+  {
+   "company": "Jump Trading Group",
+   "title": "Software Engineer Intern",
+   "expected": true
+  },
+  {
+   "company": "IMC",
+   "title": "Graduate Software Engineer",
+   "expected": true
+  },
+  {
+   "company": "IMC Health",
+   "title": "Software Engineer",
+   "expected": false
+  },
+  {
+   "company": "DE Shaw",
+   "title": "Member Technical",
+   "expected": true
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Quantitative Engineer",
+   "expected": true
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Software Engineer",
+   "expected": false
+  },
+  {
+   "company": "Quantiphi",
+   "title": "Machine Learning Engineer",
+   "expected": false
+  }
+ ],
+ "experienced": [
+  {
+   "text": "Extensive years of hands-on industry data science experience",
+   "expected": true
+  },
+  {
+   "text": "Exceptional communication skills with a track record of articulating complex designs",
+   "expected": true
+  },
+  {
+   "text": "Mentor junior engineers and own the roadmap",
+   "expected": true
+  },
+  {
+   "text": "Proven experience coding in Python or C++",
+   "expected": false
+  },
+  {
+   "text": "You will be mentored by senior engineers",
+   "expected": false
+  },
+  {
+   "text": "Extensive learning programme for new joiners",
+   "expected": false
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+# Where you can work without a visa. Jobs here rank above other preferred
+# locations; foreign postings that say "no sponsorship" / "must be authorized to work"
+# are pushed down. Defaults to the first country in `locations`.
+home_country: India
+
+# Your graduating batch. Postings open to it get a bonus; postings that only accept other
+# batches ("2026 graduates only") are capped at LOW.
+graduation_year: 2027
+
+# Not worth your time for now: never scraped, never shown, hidden from the website.
+# Delete a line (then run `python -m src.main --rescore`) to bring it back.
+skip:
+  # trading firms / quant funds
+  companies:
+    - Jane Street
+    - Hudson River Trading
+    - Graviton Research Capital
+    - Jump Trading
+    - QuadEye
+    - NK Securities
+    - Optiver
+    - Squarepoint Capital
+    - Citadel Securities
+    - Two Sigma
+    - AlphaGrep
+    - D.E. Shaw
+    - Tower Research Capital
+    - WorldQuant
+    - Plutus Research
+    - Trexquant
+    - Ebullient Securities
+    - iRage
+    - IMC
+  # whole words in a job title, at any company
+  title_words:
+    - quant
+    - quantitative
+    - quants
+    - strats
+    - trader
+    - trading
+
+locations:
+  - India
+  - Delhi
+  - New Delhi
+  - Bangalore
+  - Bengaluru
+  - Hyderabad
+  - Mumbai
+  - Pune
+  - Gurgaon
+  - Gurugram
+  - Noida
+  - Navi Mumbai
+  - Remote
+
+roles:
+  - Machine Learning Engineer
+  - AI Engineer
+  - ML Intern
+  - Machine Learning Intern
+  - Software Engineer
+  - Software Development Engineer
+  - Generative AI
+  - Research Intern
+  - Applied Scientist
+  - Data Scientist
+  - Backend Engineer
+  - Frontend Engineer
+  - Full Stack Engineer
+  - SWE 
+  - Product Manager
+
+employment_types:
+  - Internship
+  - Full Time
+
+experience:
+  max_years: 0
+  # strict=true: jobs asking for more than max_years (+ tolerance) are capped at
+  # LOW so they never reach the email. strict=false: just note it as a concern.
+  strict: true
+  tolerance_years: 1
+
+# Hard-filter behaviour
+filtering:
+  # If true, jobs with completely unknown/empty locations are kept for review
+  keep_ambiguous_locations: true
+  # If true, jobs with unknown employment type are kept for review
+  keep_unknown_employment_type: true
+  # Drop jobs not seen on their board for this many days before the latest run (companies
+  # removed from the sheet, boards that stopped answering)
+  max_unseen_days: 14
+
+notification:
+  frequency: daily
+  time: "09:00"
+  # Only email jobs with match_level at/above this level (HIGH/MEDIUM/LOW)
+  min_match_level: MEDIUM
+  max_jobs_per_email: 30
+  # false = title/company/location/level/link only (no summaries, no skill lists)
+  include_explanations: false
+
+email:
+  enabled: false
+  provider: smtp
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+  use_tls: true
+  sender: ""
+  recipient: ""
+  subject_prefix: "New Job Matches"
+
+scraping:
+  request_timeout_seconds: 25
+  max_jobs_per_company: 500
+  # Detail pages fetched per company on generic-HTML fallback sites.
+  # Lower = faster daily runs. API boards (Greenhouse/Lever/Ashby/SR) unaffected.
+  generic_detail_cap: 30
+  # Sheet 'Jobs Visible?' verdicts to skip without fetching. Empty = check every company
+  # every run (the old 12-Oct link check marked 30 companies 'Blocked/unreachable' after a
+  # single failed fetch, which hid them from every run since).
+  skip_visibility: []
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) job-discovery-agent/1.0"
+  # How many consecutive runs a job may be missing before EXPIRED
+  missed_runs_before_expired: 2
+
+discovery:
+  enabled: true
+  request_timeout_seconds: 20
+
+matching:
+  # cosine similarity threshold (TF-IDF fallback) for semantic role match
+  semantic_threshold: 0.15
+  # LLM adjudicates only scores in [llm_min_score, semantic_threshold); below that
+  # it auto-rejects without spending a call
+  llm_min_score: 0.08
+  # RAG-similar reuse: reuse a stored verdict when job-text cosine >= threshold
+  similar_reuse_enabled: true
+  similar_reuse_threshold: 0.93
+  # minimum resume-match score to count as relevant
+  min_resume_score: 0.25
+  # Optional: sentence-transformers model (used only if package installed)
+  embedding_model: "all-MiniLM-L6-v2"
+
+# LLM via OpenRouter (https://openrouter.ai).
+# Active only when OPENROUTER_API_KEY is set in the environment / .env.
+# Without a key the pipeline silently falls back to deterministic matching.
+llm:
+  enabled: true
+  # Free default: routes to a free model. Any model id works, e.g.
+  # "meta-llama/llama-3.1-8b-instruct:free" or a paid id like "openai/gpt-4o-mini".
+  model: "openrouter/free"
+  api_key_env: "OPENROUTER_API_KEY"
+  timeout_seconds: 30
+  max_tokens: 300
+  temperature: 0.2
+  # Max LLM calls per run; 0 = unlimited. OpenRouter free tier = 50/day total
+  # (anything over budget silently uses deterministic fallback instead)
+  max_calls_per_run: 25
+  # Ask the LLM to adjudicate role matches the deterministic filter is unsure about
+  adjudicate_roles: true
+  # Match levels that get an LLM-written summary appended to the explanation
+  explain_match_levels:
+    - HIGH
+    - MEDIUM

@@ -1,0 +1,2258 @@
+{
+ "_comment": "Shared geography gazetteer used by BOTH the Python agent (src/matching/geo.py) and the Node server (server/services/locationFilter.js). Keys are ISO-3166 alpha-2 codes. Names are lowercase; matched on word boundaries. Avoid adding city names that are common English words (reading, nice, mobile...).",
+ "countries": {
+  "IN": {
+   "name": "India",
+   "aliases": [
+    "india",
+    "bharat"
+   ],
+   "regions": [
+    "karnataka",
+    "maharashtra",
+    "telangana",
+    "haryana",
+    "uttar pradesh",
+    "tamil nadu",
+    "west bengal",
+    "gujarat",
+    "kerala",
+    "rajasthan",
+    "andhra pradesh",
+    "punjab",
+    "madhya pradesh",
+    "odisha",
+    "goa",
+    "delhi ncr",
+    "ncr",
+    "chandigarh",
+    "bihar",
+    "assam",
+    "uttarakhand",
+    "jharkhand"
+   ],
+   "cities": [
+    "bangalore",
+    "bengaluru",
+    "hyderabad",
+    "secunderabad",
+    "mumbai",
+    "bombay",
+    "navi mumbai",
+    "thane",
+    "pune",
+    "poona",
+    "delhi",
+    "new delhi",
+    "gurgaon",
+    "gurugram",
+    "noida",
+    "greater noida",
+    "faridabad",
+    "ghaziabad",
+    "chennai",
+    "madras",
+    "kolkata",
+    "calcutta",
+    "ahmedabad",
+    "gandhinagar",
+    "kochi",
+    "cochin",
+    "jaipur",
+    "indore",
+    "coimbatore",
+    "thiruvananthapuram",
+    "trivandrum",
+    "mysore",
+    "mysuru",
+    "vadodara",
+    "nagpur",
+    "bhubaneswar",
+    "lucknow",
+    "visakhapatnam",
+    "vizag",
+    "mohali",
+    "surat",
+    "bhopal",
+    "mangalore",
+    "mangaluru",
+    "hubli",
+    "kanpur",
+    "patna",
+    "guwahati",
+    "dehradun",
+    "vijayawada",
+    "madurai",
+    "nashik",
+    "ranchi",
+    "raipur",
+    "manesar",
+    "gift city",
+    "sanand"
+   ],
+   "iso3": [
+    "ind"
+   ]
+  },
+  "US": {
+   "name": "United States",
+   "aliases": [
+    "united states",
+    "united states of america",
+    "usa",
+    "u.s.a",
+    "america"
+   ],
+   "regions": [
+    "alabama",
+    "alaska",
+    "arizona",
+    "arkansas",
+    "california",
+    "colorado",
+    "connecticut",
+    "delaware",
+    "florida",
+    "hawaii",
+    "idaho",
+    "illinois",
+    "indiana",
+    "iowa",
+    "kansas",
+    "kentucky",
+    "louisiana",
+    "maine",
+    "maryland",
+    "massachusetts",
+    "michigan",
+    "minnesota",
+    "mississippi",
+    "missouri",
+    "montana",
+    "nebraska",
+    "nevada",
+    "new hampshire",
+    "new jersey",
+    "new mexico",
+    "new york",
+    "north carolina",
+    "north dakota",
+    "ohio",
+    "oklahoma",
+    "oregon",
+    "pennsylvania",
+    "rhode island",
+    "south carolina",
+    "south dakota",
+    "tennessee",
+    "texas",
+    "utah",
+    "vermont",
+    "virginia",
+    "washington",
+    "west virginia",
+    "wisconsin",
+    "wyoming",
+    "district of columbia",
+    "washington dc",
+    "washington d.c.",
+    "bay area",
+    "silicon valley"
+   ],
+   "state_codes": [
+    "al",
+    "ak",
+    "az",
+    "ar",
+    "ca",
+    "co",
+    "ct",
+    "de",
+    "fl",
+    "ga",
+    "hi",
+    "id",
+    "il",
+    "in",
+    "ia",
+    "ks",
+    "ky",
+    "la",
+    "me",
+    "md",
+    "ma",
+    "mi",
+    "mn",
+    "ms",
+    "mo",
+    "mt",
+    "ne",
+    "nv",
+    "nh",
+    "nj",
+    "nm",
+    "ny",
+    "nc",
+    "nd",
+    "oh",
+    "ok",
+    "or",
+    "pa",
+    "ri",
+    "sc",
+    "sd",
+    "tn",
+    "tx",
+    "ut",
+    "vt",
+    "va",
+    "wa",
+    "wv",
+    "wi",
+    "wy",
+    "dc"
+   ],
+   "cities": [
+    "new york",
+    "new york city",
+    "nyc",
+    "manhattan",
+    "brooklyn",
+    "san francisco",
+    "south san francisco",
+    "san jose",
+    "santa clara",
+    "sunnyvale",
+    "mountain view",
+    "palo alto",
+    "menlo park",
+    "cupertino",
+    "redwood city",
+    "san mateo",
+    "fremont",
+    "milpitas",
+    "los gatos",
+    "oakland",
+    "berkeley",
+    "emeryville",
+    "los angeles",
+    "santa monica",
+    "irvine",
+    "san diego",
+    "seattle",
+    "bellevue",
+    "redmond",
+    "kirkland",
+    "austin",
+    "dallas",
+    "houston",
+    "plano",
+    "san antonio",
+    "boston",
+    "cambridge, ma",
+    "somerville",
+    "chicago",
+    "denver",
+    "boulder",
+    "atlanta",
+    "miami",
+    "philadelphia",
+    "pittsburgh",
+    "phoenix",
+    "salt lake city",
+    "lehi",
+    "raleigh",
+    "durham",
+    "charlotte",
+    "nashville",
+    "detroit",
+    "ann arbor",
+    "minneapolis",
+    "portland",
+    "columbus",
+    "madison",
+    "baltimore",
+    "princeton",
+    "hoboken",
+    "jersey city",
+    "stamford",
+    "greenwich",
+    "arlington",
+    "mclean",
+    "reston",
+    "herndon",
+    "tampa",
+    "orlando",
+    "st. louis",
+    "kansas city",
+    "indianapolis",
+    "cincinnati",
+    "las vegas",
+    "sacramento",
+    "new haven",
+    "providence",
+    "huntsville",
+    "essex junction",
+    "hillsboro"
+   ],
+   "iso3": [
+    "usa"
+   ]
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "aliases": [
+    "united kingdom",
+    "uk",
+    "u.k.",
+    "great britain",
+    "britain",
+    "england",
+    "scotland",
+    "wales",
+    "northern ireland"
+   ],
+   "regions": [
+    "greater london"
+   ],
+   "cities": [
+    "london",
+    "manchester",
+    "edinburgh",
+    "cambridge",
+    "oxford",
+    "bristol",
+    "glasgow",
+    "belfast",
+    "birmingham",
+    "leeds",
+    "newcastle",
+    "sheffield",
+    "nottingham",
+    "liverpool",
+    "cardiff",
+    "brighton",
+    "milton keynes",
+    "guildford",
+    "slough"
+   ],
+   "iso3": [
+    "gbr"
+   ]
+  },
+  "AE": {
+   "name": "United Arab Emirates",
+   "aliases": [
+    "united arab emirates",
+    "uae",
+    "u.a.e",
+    "emirates"
+   ],
+   "regions": [],
+   "cities": [
+    "dubai",
+    "abu dhabi",
+    "sharjah",
+    "ajman"
+   ],
+   "iso3": []
+  },
+  "SA": {
+   "name": "Saudi Arabia",
+   "aliases": [
+    "saudi arabia",
+    "ksa",
+    "saudi",
+    "kingdom of saudi arabia"
+   ],
+   "regions": [],
+   "cities": [
+    "riyadh",
+    "jeddah",
+    "dammam",
+    "khobar",
+    "al khobar",
+    "dhahran",
+    "neom",
+    "mecca",
+    "medina"
+   ],
+   "iso3": []
+  },
+  "QA": {
+   "name": "Qatar",
+   "aliases": [
+    "qatar"
+   ],
+   "regions": [],
+   "cities": [
+    "doha"
+   ],
+   "iso3": []
+  },
+  "KW": {
+   "name": "Kuwait",
+   "aliases": [
+    "kuwait"
+   ],
+   "regions": [],
+   "cities": [
+    "kuwait city"
+   ],
+   "iso3": []
+  },
+  "OM": {
+   "name": "Oman",
+   "aliases": [
+    "oman"
+   ],
+   "regions": [],
+   "cities": [
+    "muscat"
+   ],
+   "iso3": []
+  },
+  "BH": {
+   "name": "Bahrain",
+   "aliases": [
+    "bahrain"
+   ],
+   "regions": [],
+   "cities": [
+    "manama"
+   ],
+   "iso3": []
+  },
+  "CN": {
+   "name": "China",
+   "aliases": [
+    "china",
+    "prc",
+    "mainland china",
+    "people's republic of china"
+   ],
+   "regions": [
+    "guangdong",
+    "zhejiang",
+    "jiangsu",
+    "sichuan",
+    "hubei",
+    "fujian",
+    "shandong"
+   ],
+   "cities": [
+    "beijing",
+    "shanghai",
+    "shenzhen",
+    "hangzhou",
+    "guangzhou",
+    "chengdu",
+    "nanjing",
+    "suzhou",
+    "wuhan",
+    "xi'an",
+    "xian",
+    "tianjin",
+    "dalian",
+    "xiamen",
+    "chongqing",
+    "qingdao",
+    "hefei",
+    "changsha",
+    "dongguan",
+    "zhuhai",
+    "wuxi",
+    "ningbo",
+    "shenyang"
+   ],
+   "iso3": [
+    "chn"
+   ]
+  },
+  "TW": {
+   "name": "Taiwan",
+   "aliases": [
+    "taiwan"
+   ],
+   "regions": [],
+   "cities": [
+    "taipei",
+    "hsinchu",
+    "taichung",
+    "kaohsiung",
+    "tainan"
+   ],
+   "iso3": [
+    "twn"
+   ]
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "aliases": [
+    "hong kong",
+    "hong kong sar"
+   ],
+   "regions": [],
+   "cities": [
+    "kowloon"
+   ],
+   "iso3": [
+    "hkg"
+   ]
+  },
+  "MO": {
+   "name": "Macau",
+   "aliases": [
+    "macau",
+    "macao"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": []
+  },
+  "SG": {
+   "name": "Singapore",
+   "aliases": [
+    "singapore"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": [
+    "sgp"
+   ]
+  },
+  "JP": {
+   "name": "Japan",
+   "aliases": [
+    "japan"
+   ],
+   "regions": [],
+   "cities": [
+    "tokyo",
+    "osaka",
+    "kyoto",
+    "yokohama",
+    "fukuoka",
+    "nagoya"
+   ],
+   "iso3": [
+    "jpn"
+   ]
+  },
+  "KR": {
+   "name": "South Korea",
+   "aliases": [
+    "south korea",
+    "korea",
+    "republic of korea"
+   ],
+   "regions": [],
+   "cities": [
+    "seoul",
+    "busan",
+    "pangyo",
+    "seongnam"
+   ],
+   "iso3": [
+    "kor"
+   ]
+  },
+  "MY": {
+   "name": "Malaysia",
+   "aliases": [
+    "malaysia"
+   ],
+   "regions": [
+    "selangor",
+    "penang"
+   ],
+   "cities": [
+    "kuala lumpur",
+    "petaling jaya",
+    "cyberjaya",
+    "johor bahru",
+    "george town"
+   ],
+   "iso3": [
+    "mys"
+   ]
+  },
+  "ID": {
+   "name": "Indonesia",
+   "aliases": [
+    "indonesia"
+   ],
+   "regions": [],
+   "cities": [
+    "jakarta",
+    "bandung",
+    "surabaya",
+    "bali"
+   ],
+   "iso3": [
+    "idn"
+   ]
+  },
+  "TH": {
+   "name": "Thailand",
+   "aliases": [
+    "thailand"
+   ],
+   "regions": [],
+   "cities": [
+    "bangkok"
+   ],
+   "iso3": [
+    "tha"
+   ]
+  },
+  "VN": {
+   "name": "Vietnam",
+   "aliases": [
+    "vietnam",
+    "viet nam"
+   ],
+   "regions": [],
+   "cities": [
+    "hanoi",
+    "ho chi minh city",
+    "ho chi minh",
+    "saigon",
+    "da nang"
+   ],
+   "iso3": [
+    "vnm"
+   ]
+  },
+  "PH": {
+   "name": "Philippines",
+   "aliases": [
+    "philippines"
+   ],
+   "regions": [],
+   "cities": [
+    "manila",
+    "makati",
+    "taguig",
+    "cebu",
+    "quezon city",
+    "pasig"
+   ],
+   "iso3": [
+    "phl"
+   ]
+  },
+  "PK": {
+   "name": "Pakistan",
+   "aliases": [
+    "pakistan"
+   ],
+   "regions": [],
+   "cities": [
+    "karachi",
+    "lahore",
+    "islamabad",
+    "rawalpindi"
+   ],
+   "iso3": [
+    "pak"
+   ]
+  },
+  "BD": {
+   "name": "Bangladesh",
+   "aliases": [
+    "bangladesh"
+   ],
+   "regions": [],
+   "cities": [
+    "dhaka",
+    "chittagong"
+   ],
+   "iso3": [
+    "bgd"
+   ]
+  },
+  "LK": {
+   "name": "Sri Lanka",
+   "aliases": [
+    "sri lanka"
+   ],
+   "regions": [],
+   "cities": [
+    "colombo"
+   ],
+   "iso3": [
+    "lka"
+   ]
+  },
+  "NP": {
+   "name": "Nepal",
+   "aliases": [
+    "nepal"
+   ],
+   "regions": [],
+   "cities": [
+    "kathmandu"
+   ],
+   "iso3": []
+  },
+  "AU": {
+   "name": "Australia",
+   "aliases": [
+    "australia"
+   ],
+   "regions": [
+    "new south wales",
+    "nsw",
+    "victoria, australia",
+    "queensland",
+    "western australia"
+   ],
+   "cities": [
+    "sydney",
+    "melbourne",
+    "brisbane",
+    "perth",
+    "adelaide",
+    "canberra"
+   ],
+   "iso3": [
+    "aus"
+   ]
+  },
+  "NZ": {
+   "name": "New Zealand",
+   "aliases": [
+    "new zealand"
+   ],
+   "regions": [],
+   "cities": [
+    "auckland",
+    "wellington",
+    "christchurch"
+   ],
+   "iso3": [
+    "nzl"
+   ]
+  },
+  "CA": {
+   "name": "Canada",
+   "aliases": [
+    "canada"
+   ],
+   "regions": [
+    "ontario",
+    "british columbia",
+    "quebec",
+    "alberta",
+    "manitoba",
+    "nova scotia"
+   ],
+   "cities": [
+    "toronto",
+    "vancouver",
+    "montreal",
+    "ottawa",
+    "waterloo",
+    "kitchener",
+    "calgary",
+    "edmonton",
+    "mississauga",
+    "markham",
+    "victoria, bc",
+    "halifax",
+    "quebec city",
+    "montréal"
+   ],
+   "iso3": [
+    "can"
+   ]
+  },
+  "MX": {
+   "name": "Mexico",
+   "aliases": [
+    "mexico"
+   ],
+   "regions": [
+    "jalisco"
+   ],
+   "cities": [
+    "mexico city",
+    "guadalajara",
+    "monterrey",
+    "cdmx"
+   ],
+   "iso3": [
+    "mex"
+   ]
+  },
+  "BR": {
+   "name": "Brazil",
+   "aliases": [
+    "brazil",
+    "brasil"
+   ],
+   "regions": [],
+   "cities": [
+    "sao paulo",
+    "são paulo",
+    "rio de janeiro",
+    "belo horizonte",
+    "curitiba",
+    "florianopolis",
+    "porto alegre",
+    "campinas"
+   ],
+   "iso3": [
+    "bra"
+   ]
+  },
+  "AR": {
+   "name": "Argentina",
+   "aliases": [
+    "argentina"
+   ],
+   "regions": [],
+   "cities": [
+    "buenos aires",
+    "cordoba"
+   ],
+   "iso3": [
+    "arg"
+   ]
+  },
+  "CL": {
+   "name": "Chile",
+   "aliases": [
+    "chile"
+   ],
+   "regions": [],
+   "cities": [
+    "santiago"
+   ],
+   "iso3": [
+    "chl"
+   ]
+  },
+  "CO": {
+   "name": "Colombia",
+   "aliases": [
+    "colombia"
+   ],
+   "regions": [],
+   "cities": [
+    "bogota",
+    "bogotá",
+    "medellin",
+    "medellín"
+   ],
+   "iso3": [
+    "col"
+   ]
+  },
+  "PE": {
+   "name": "Peru",
+   "aliases": [
+    "peru"
+   ],
+   "regions": [],
+   "cities": [
+    "lima"
+   ],
+   "iso3": [
+    "per"
+   ]
+  },
+  "UY": {
+   "name": "Uruguay",
+   "aliases": [
+    "uruguay"
+   ],
+   "regions": [],
+   "cities": [
+    "montevideo"
+   ],
+   "iso3": []
+  },
+  "CR": {
+   "name": "Costa Rica",
+   "aliases": [
+    "costa rica"
+   ],
+   "regions": [],
+   "cities": [
+    "san jose, costa rica",
+    "heredia"
+   ],
+   "iso3": []
+  },
+  "DE": {
+   "name": "Germany",
+   "aliases": [
+    "germany",
+    "deutschland"
+   ],
+   "regions": [
+    "bavaria"
+   ],
+   "cities": [
+    "berlin",
+    "munich",
+    "münchen",
+    "hamburg",
+    "frankfurt",
+    "cologne",
+    "köln",
+    "stuttgart",
+    "dusseldorf",
+    "düsseldorf",
+    "leipzig",
+    "dresden",
+    "karlsruhe",
+    "heidelberg",
+    "nuremberg",
+    "walldorf"
+   ],
+   "iso3": [
+    "deu"
+   ]
+  },
+  "FR": {
+   "name": "France",
+   "aliases": [
+    "france"
+   ],
+   "regions": [],
+   "cities": [
+    "paris",
+    "lyon",
+    "toulouse",
+    "marseille",
+    "grenoble",
+    "sophia antipolis",
+    "bordeaux",
+    "lille"
+   ],
+   "iso3": [
+    "fra"
+   ]
+  },
+  "NL": {
+   "name": "Netherlands",
+   "aliases": [
+    "netherlands",
+    "the netherlands",
+    "holland"
+   ],
+   "regions": [],
+   "cities": [
+    "amsterdam",
+    "rotterdam",
+    "eindhoven",
+    "utrecht",
+    "the hague",
+    "delft"
+   ],
+   "iso3": [
+    "nld"
+   ]
+  },
+  "BE": {
+   "name": "Belgium",
+   "aliases": [
+    "belgium"
+   ],
+   "regions": [],
+   "cities": [
+    "brussels",
+    "antwerp",
+    "ghent",
+    "leuven"
+   ],
+   "iso3": [
+    "bel"
+   ]
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "aliases": [
+    "luxembourg"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": []
+  },
+  "IE": {
+   "name": "Ireland",
+   "aliases": [
+    "ireland",
+    "republic of ireland"
+   ],
+   "regions": [],
+   "cities": [
+    "dublin",
+    "cork",
+    "galway",
+    "limerick"
+   ],
+   "iso3": [
+    "irl"
+   ]
+  },
+  "ES": {
+   "name": "Spain",
+   "aliases": [
+    "spain",
+    "españa"
+   ],
+   "regions": [
+    "catalonia"
+   ],
+   "cities": [
+    "madrid",
+    "barcelona",
+    "valencia",
+    "seville",
+    "malaga",
+    "málaga",
+    "bilbao"
+   ],
+   "iso3": [
+    "esp"
+   ]
+  },
+  "PT": {
+   "name": "Portugal",
+   "aliases": [
+    "portugal"
+   ],
+   "regions": [],
+   "cities": [
+    "lisbon",
+    "lisboa",
+    "porto",
+    "braga"
+   ],
+   "iso3": [
+    "prt"
+   ]
+  },
+  "IT": {
+   "name": "Italy",
+   "aliases": [
+    "italy",
+    "italia"
+   ],
+   "regions": [],
+   "cities": [
+    "milan",
+    "milano",
+    "rome",
+    "roma",
+    "turin",
+    "torino",
+    "bologna",
+    "florence"
+   ],
+   "iso3": [
+    "ita"
+   ]
+  },
+  "CH": {
+   "name": "Switzerland",
+   "aliases": [
+    "switzerland",
+    "schweiz",
+    "suisse"
+   ],
+   "regions": [],
+   "cities": [
+    "zurich",
+    "zürich",
+    "geneva",
+    "lausanne",
+    "basel",
+    "zug",
+    "bern"
+   ],
+   "iso3": [
+    "che"
+   ]
+  },
+  "AT": {
+   "name": "Austria",
+   "aliases": [
+    "austria"
+   ],
+   "regions": [],
+   "cities": [
+    "vienna",
+    "wien",
+    "graz",
+    "linz"
+   ],
+   "iso3": [
+    "aut"
+   ]
+  },
+  "SE": {
+   "name": "Sweden",
+   "aliases": [
+    "sweden"
+   ],
+   "regions": [],
+   "cities": [
+    "stockholm",
+    "gothenburg",
+    "malmo",
+    "malmö",
+    "lund"
+   ],
+   "iso3": [
+    "swe"
+   ]
+  },
+  "NO": {
+   "name": "Norway",
+   "aliases": [
+    "norway"
+   ],
+   "regions": [],
+   "cities": [
+    "oslo",
+    "bergen",
+    "trondheim"
+   ],
+   "iso3": [
+    "nor"
+   ]
+  },
+  "DK": {
+   "name": "Denmark",
+   "aliases": [
+    "denmark"
+   ],
+   "regions": [],
+   "cities": [
+    "copenhagen",
+    "aarhus"
+   ],
+   "iso3": [
+    "dnk"
+   ]
+  },
+  "FI": {
+   "name": "Finland",
+   "aliases": [
+    "finland"
+   ],
+   "regions": [],
+   "cities": [
+    "helsinki",
+    "espoo",
+    "tampere",
+    "oulu"
+   ],
+   "iso3": [
+    "fin"
+   ]
+  },
+  "IS": {
+   "name": "Iceland",
+   "aliases": [
+    "iceland"
+   ],
+   "regions": [],
+   "cities": [
+    "reykjavik"
+   ],
+   "iso3": []
+  },
+  "PL": {
+   "name": "Poland",
+   "aliases": [
+    "poland",
+    "polska"
+   ],
+   "regions": [],
+   "cities": [
+    "warsaw",
+    "warszawa",
+    "krakow",
+    "kraków",
+    "wroclaw",
+    "wrocław",
+    "gdansk",
+    "gdańsk",
+    "poznan",
+    "poznań",
+    "lodz",
+    "katowice"
+   ],
+   "iso3": [
+    "pol"
+   ]
+  },
+  "CZ": {
+   "name": "Czechia",
+   "aliases": [
+    "czech republic",
+    "czechia"
+   ],
+   "regions": [],
+   "cities": [
+    "prague",
+    "praha",
+    "brno",
+    "ostrava"
+   ],
+   "iso3": [
+    "cze"
+   ]
+  },
+  "SK": {
+   "name": "Slovakia",
+   "aliases": [
+    "slovakia"
+   ],
+   "regions": [],
+   "cities": [
+    "bratislava",
+    "kosice"
+   ],
+   "iso3": []
+  },
+  "HU": {
+   "name": "Hungary",
+   "aliases": [
+    "hungary"
+   ],
+   "regions": [],
+   "cities": [
+    "budapest",
+    "debrecen"
+   ],
+   "iso3": [
+    "hun"
+   ]
+  },
+  "RO": {
+   "name": "Romania",
+   "aliases": [
+    "romania"
+   ],
+   "regions": [],
+   "cities": [
+    "bucharest",
+    "cluj-napoca",
+    "cluj",
+    "iasi",
+    "timisoara"
+   ],
+   "iso3": [
+    "rou"
+   ]
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "aliases": [
+    "bulgaria"
+   ],
+   "regions": [],
+   "cities": [
+    "sofia",
+    "plovdiv"
+   ],
+   "iso3": [
+    "bgr"
+   ]
+  },
+  "GR": {
+   "name": "Greece",
+   "aliases": [
+    "greece"
+   ],
+   "regions": [],
+   "cities": [
+    "athens",
+    "thessaloniki"
+   ],
+   "iso3": [
+    "grc"
+   ]
+  },
+  "RS": {
+   "name": "Serbia",
+   "aliases": [
+    "serbia"
+   ],
+   "regions": [],
+   "cities": [
+    "belgrade",
+    "novi sad"
+   ],
+   "iso3": [
+    "srb"
+   ]
+  },
+  "HR": {
+   "name": "Croatia",
+   "aliases": [
+    "croatia"
+   ],
+   "regions": [],
+   "cities": [
+    "zagreb"
+   ],
+   "iso3": []
+  },
+  "SI": {
+   "name": "Slovenia",
+   "aliases": [
+    "slovenia"
+   ],
+   "regions": [],
+   "cities": [
+    "ljubljana"
+   ],
+   "iso3": []
+  },
+  "UA": {
+   "name": "Ukraine",
+   "aliases": [
+    "ukraine"
+   ],
+   "regions": [],
+   "cities": [
+    "kyiv",
+    "kiev",
+    "lviv",
+    "kharkiv",
+    "odesa",
+    "dnipro"
+   ],
+   "iso3": [
+    "ukr"
+   ]
+  },
+  "BY": {
+   "name": "Belarus",
+   "aliases": [
+    "belarus"
+   ],
+   "regions": [],
+   "cities": [
+    "minsk"
+   ],
+   "iso3": []
+  },
+  "RU": {
+   "name": "Russia",
+   "aliases": [
+    "russia",
+    "russian federation"
+   ],
+   "regions": [],
+   "cities": [
+    "moscow",
+    "saint petersburg",
+    "st petersburg"
+   ],
+   "iso3": [
+    "rus"
+   ]
+  },
+  "EE": {
+   "name": "Estonia",
+   "aliases": [
+    "estonia"
+   ],
+   "regions": [],
+   "cities": [
+    "tallinn",
+    "tartu"
+   ],
+   "iso3": [
+    "est"
+   ]
+  },
+  "LV": {
+   "name": "Latvia",
+   "aliases": [
+    "latvia"
+   ],
+   "regions": [],
+   "cities": [
+    "riga"
+   ],
+   "iso3": []
+  },
+  "LT": {
+   "name": "Lithuania",
+   "aliases": [
+    "lithuania"
+   ],
+   "regions": [],
+   "cities": [
+    "vilnius",
+    "kaunas"
+   ],
+   "iso3": []
+  },
+  "AM": {
+   "name": "Armenia",
+   "aliases": [
+    "armenia"
+   ],
+   "regions": [],
+   "cities": [
+    "yerevan"
+   ],
+   "iso3": []
+  },
+  "GE": {
+   "name": "Georgia (country)",
+   "aliases": [
+    "georgia (country)",
+    "tbilisi, georgia"
+   ],
+   "regions": [],
+   "cities": [
+    "tbilisi"
+   ],
+   "iso3": []
+  },
+  "AZ": {
+   "name": "Azerbaijan",
+   "aliases": [
+    "azerbaijan"
+   ],
+   "regions": [],
+   "cities": [
+    "baku"
+   ],
+   "iso3": []
+  },
+  "KZ": {
+   "name": "Kazakhstan",
+   "aliases": [
+    "kazakhstan"
+   ],
+   "regions": [],
+   "cities": [
+    "almaty",
+    "astana"
+   ],
+   "iso3": []
+  },
+  "TR": {
+   "name": "Turkey",
+   "aliases": [
+    "turkey",
+    "türkiye",
+    "turkiye"
+   ],
+   "regions": [],
+   "cities": [
+    "istanbul",
+    "ankara",
+    "izmir"
+   ],
+   "iso3": [
+    "tur"
+   ]
+  },
+  "IL": {
+   "name": "Israel",
+   "aliases": [
+    "israel"
+   ],
+   "regions": [],
+   "cities": [
+    "tel aviv",
+    "tel aviv-yafo",
+    "jerusalem",
+    "haifa",
+    "herzliya",
+    "petah tikva",
+    "ra'anana",
+    "raanana",
+    "netanya",
+    "yokneam",
+    "ramat gan"
+   ],
+   "iso3": [
+    "isr"
+   ]
+  },
+  "CY": {
+   "name": "Cyprus",
+   "aliases": [
+    "cyprus"
+   ],
+   "regions": [],
+   "cities": [
+    "limassol",
+    "nicosia"
+   ],
+   "iso3": []
+  },
+  "MT": {
+   "name": "Malta",
+   "aliases": [
+    "malta"
+   ],
+   "regions": [],
+   "cities": [
+    "valletta"
+   ],
+   "iso3": []
+  },
+  "EG": {
+   "name": "Egypt",
+   "aliases": [
+    "egypt"
+   ],
+   "regions": [],
+   "cities": [
+    "cairo",
+    "alexandria",
+    "giza"
+   ],
+   "iso3": [
+    "egy"
+   ]
+  },
+  "MA": {
+   "name": "Morocco",
+   "aliases": [
+    "morocco"
+   ],
+   "regions": [],
+   "cities": [
+    "casablanca",
+    "rabat"
+   ],
+   "iso3": []
+  },
+  "TN": {
+   "name": "Tunisia",
+   "aliases": [
+    "tunisia"
+   ],
+   "regions": [],
+   "cities": [
+    "tunis"
+   ],
+   "iso3": []
+  },
+  "JO": {
+   "name": "Jordan",
+   "aliases": [
+    "jordan"
+   ],
+   "regions": [],
+   "cities": [
+    "amman"
+   ],
+   "iso3": []
+  },
+  "LB": {
+   "name": "Lebanon",
+   "aliases": [
+    "lebanon"
+   ],
+   "regions": [],
+   "cities": [
+    "beirut"
+   ],
+   "iso3": []
+  },
+  "NG": {
+   "name": "Nigeria",
+   "aliases": [
+    "nigeria"
+   ],
+   "regions": [],
+   "cities": [
+    "lagos",
+    "abuja"
+   ],
+   "iso3": [
+    "nga"
+   ]
+  },
+  "KE": {
+   "name": "Kenya",
+   "aliases": [
+    "kenya"
+   ],
+   "regions": [],
+   "cities": [
+    "nairobi"
+   ],
+   "iso3": [
+    "ken"
+   ]
+  },
+  "GH": {
+   "name": "Ghana",
+   "aliases": [
+    "ghana"
+   ],
+   "regions": [],
+   "cities": [
+    "accra"
+   ],
+   "iso3": []
+  },
+  "ZA": {
+   "name": "South Africa",
+   "aliases": [
+    "south africa"
+   ],
+   "regions": [],
+   "cities": [
+    "johannesburg",
+    "cape town",
+    "durban",
+    "pretoria"
+   ],
+   "iso3": [
+    "zaf"
+   ]
+  },
+  "RW": {
+   "name": "Rwanda",
+   "aliases": [
+    "rwanda"
+   ],
+   "regions": [],
+   "cities": [
+    "kigali"
+   ],
+   "iso3": []
+  },
+  "GT": {
+   "name": "Guatemala",
+   "aliases": [
+    "guatemala"
+   ],
+   "regions": [],
+   "cities": [
+    "guatemala city"
+   ],
+   "iso3": []
+  },
+  "EC": {
+   "name": "Ecuador",
+   "aliases": [
+    "ecuador"
+   ],
+   "regions": [],
+   "cities": [
+    "quito",
+    "guayaquil"
+   ],
+   "iso3": []
+  },
+  "KH": {
+   "name": "Cambodia",
+   "aliases": [
+    "cambodia"
+   ],
+   "regions": [],
+   "cities": [
+    "phnom penh"
+   ],
+   "iso3": []
+  },
+  "XK": {
+   "name": "Kosovo",
+   "aliases": [
+    "kosovo"
+   ],
+   "regions": [],
+   "cities": [
+    "pristina"
+   ],
+   "iso3": []
+  },
+  "BM": {
+   "name": "Bermuda",
+   "aliases": [
+    "bermuda"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": []
+  },
+  "SV": {
+   "name": "El Salvador",
+   "aliases": [
+    "el salvador"
+   ],
+   "regions": [],
+   "cities": [
+    "san salvador"
+   ],
+   "iso3": []
+  },
+  "HN": {
+   "name": "Honduras",
+   "aliases": [
+    "honduras"
+   ],
+   "regions": [],
+   "cities": [
+    "tegucigalpa"
+   ],
+   "iso3": []
+  },
+  "PA": {
+   "name": "Panama",
+   "aliases": [
+    "panama"
+   ],
+   "regions": [],
+   "cities": [
+    "panama city"
+   ],
+   "iso3": []
+  },
+  "DO": {
+   "name": "Dominican Republic",
+   "aliases": [
+    "dominican republic"
+   ],
+   "regions": [],
+   "cities": [
+    "santo domingo"
+   ],
+   "iso3": []
+  },
+  "BO": {
+   "name": "Bolivia",
+   "aliases": [
+    "bolivia"
+   ],
+   "regions": [],
+   "cities": [
+    "la paz"
+   ],
+   "iso3": []
+  },
+  "PY": {
+   "name": "Paraguay",
+   "aliases": [
+    "paraguay"
+   ],
+   "regions": [],
+   "cities": [
+    "asuncion"
+   ],
+   "iso3": []
+  },
+  "VE": {
+   "name": "Venezuela",
+   "aliases": [
+    "venezuela"
+   ],
+   "regions": [],
+   "cities": [
+    "caracas"
+   ],
+   "iso3": []
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "aliases": [
+    "puerto rico"
+   ],
+   "regions": [],
+   "cities": [
+    "san juan"
+   ],
+   "iso3": []
+  },
+  "JM": {
+   "name": "Jamaica",
+   "aliases": [
+    "jamaica"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": []
+  },
+  "BA": {
+   "name": "Bosnia and Herzegovina",
+   "aliases": [
+    "bosnia and herzegovina"
+   ],
+   "regions": [],
+   "cities": [
+    "sarajevo"
+   ],
+   "iso3": []
+  },
+  "MK": {
+   "name": "North Macedonia",
+   "aliases": [
+    "north macedonia"
+   ],
+   "regions": [],
+   "cities": [
+    "skopje"
+   ],
+   "iso3": []
+  },
+  "AL": {
+   "name": "Albania",
+   "aliases": [
+    "albania"
+   ],
+   "regions": [],
+   "cities": [
+    "tirana"
+   ],
+   "iso3": []
+  },
+  "ME": {
+   "name": "Montenegro",
+   "aliases": [
+    "montenegro"
+   ],
+   "regions": [],
+   "cities": [
+    "podgorica"
+   ],
+   "iso3": []
+  },
+  "MD": {
+   "name": "Moldova",
+   "aliases": [
+    "moldova"
+   ],
+   "regions": [],
+   "cities": [
+    "chisinau"
+   ],
+   "iso3": []
+  },
+  "UZ": {
+   "name": "Uzbekistan",
+   "aliases": [
+    "uzbekistan"
+   ],
+   "regions": [],
+   "cities": [
+    "tashkent"
+   ],
+   "iso3": []
+  },
+  "MM": {
+   "name": "Myanmar",
+   "aliases": [
+    "myanmar"
+   ],
+   "regions": [],
+   "cities": [
+    "yangon"
+   ],
+   "iso3": []
+  },
+  "LA": {
+   "name": "Laos",
+   "aliases": [
+    "laos"
+   ],
+   "regions": [],
+   "cities": [
+    "vientiane"
+   ],
+   "iso3": []
+  },
+  "BN": {
+   "name": "Brunei",
+   "aliases": [
+    "brunei"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": []
+  },
+  "MU": {
+   "name": "Mauritius",
+   "aliases": [
+    "mauritius"
+   ],
+   "regions": [],
+   "cities": [],
+   "iso3": []
+  },
+  "ET": {
+   "name": "Ethiopia",
+   "aliases": [
+    "ethiopia"
+   ],
+   "regions": [],
+   "cities": [
+    "addis ababa"
+   ],
+   "iso3": []
+  },
+  "UG": {
+   "name": "Uganda",
+   "aliases": [
+    "uganda"
+   ],
+   "regions": [],
+   "cities": [
+    "kampala"
+   ],
+   "iso3": []
+  },
+  "TZ": {
+   "name": "Tanzania",
+   "aliases": [
+    "tanzania"
+   ],
+   "regions": [],
+   "cities": [
+    "dar es salaam"
+   ],
+   "iso3": []
+  },
+  "SN": {
+   "name": "Senegal",
+   "aliases": [
+    "senegal"
+   ],
+   "regions": [],
+   "cities": [
+    "dakar"
+   ],
+   "iso3": []
+  },
+  "CI": {
+   "name": "Ivory Coast",
+   "aliases": [
+    "ivory coast"
+   ],
+   "regions": [],
+   "cities": [
+    "abidjan"
+   ],
+   "iso3": []
+  },
+  "DZ": {
+   "name": "Algeria",
+   "aliases": [
+    "algeria"
+   ],
+   "regions": [],
+   "cities": [
+    "algiers"
+   ],
+   "iso3": []
+  },
+  "IQ": {
+   "name": "Iraq",
+   "aliases": [
+    "iraq"
+   ],
+   "regions": [],
+   "cities": [
+    "baghdad"
+   ],
+   "iso3": []
+  },
+  "MN": {
+   "name": "Mongolia",
+   "aliases": [
+    "mongolia"
+   ],
+   "regions": [],
+   "cities": [
+    "ulaanbaatar"
+   ],
+   "iso3": []
+  }
+ },
+ "macro_regions": {
+  "apac": [
+   "IN",
+   "CN",
+   "TW",
+   "HK",
+   "SG",
+   "JP",
+   "KR",
+   "MY",
+   "ID",
+   "TH",
+   "VN",
+   "PH",
+   "AU",
+   "NZ",
+   "PK",
+   "BD",
+   "LK",
+   "NP"
+  ],
+  "asia pacific": [
+   "IN",
+   "CN",
+   "TW",
+   "HK",
+   "SG",
+   "JP",
+   "KR",
+   "MY",
+   "ID",
+   "TH",
+   "VN",
+   "PH",
+   "AU",
+   "NZ",
+   "PK",
+   "BD",
+   "LK",
+   "NP"
+  ],
+  "asia": [
+   "IN",
+   "CN",
+   "TW",
+   "HK",
+   "SG",
+   "JP",
+   "KR",
+   "MY",
+   "ID",
+   "TH",
+   "VN",
+   "PH",
+   "PK",
+   "BD",
+   "LK",
+   "NP"
+  ],
+  "south asia": [
+   "IN",
+   "PK",
+   "BD",
+   "LK",
+   "NP"
+  ],
+  "emea": [
+   "GB",
+   "IE",
+   "DE",
+   "FR",
+   "NL",
+   "BE",
+   "ES",
+   "PT",
+   "IT",
+   "CH",
+   "AT",
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "PL",
+   "CZ",
+   "HU",
+   "RO",
+   "BG",
+   "GR",
+   "AE",
+   "SA",
+   "QA",
+   "KW",
+   "OM",
+   "BH",
+   "IL",
+   "EG",
+   "ZA",
+   "NG",
+   "KE",
+   "TR"
+  ],
+  "europe": [
+   "GB",
+   "IE",
+   "DE",
+   "FR",
+   "NL",
+   "BE",
+   "ES",
+   "PT",
+   "IT",
+   "CH",
+   "AT",
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "PL",
+   "CZ",
+   "HU",
+   "RO",
+   "BG",
+   "GR",
+   "EE",
+   "LV",
+   "LT",
+   "UA",
+   "RS",
+   "HR",
+   "SI",
+   "SK"
+  ],
+  "eu": [
+   "IE",
+   "DE",
+   "FR",
+   "NL",
+   "BE",
+   "ES",
+   "PT",
+   "IT",
+   "AT",
+   "SE",
+   "DK",
+   "FI",
+   "PL",
+   "CZ",
+   "HU",
+   "RO",
+   "BG",
+   "GR",
+   "EE",
+   "LV",
+   "LT",
+   "HR",
+   "SI",
+   "SK",
+   "LU"
+  ],
+  "middle east": [
+   "AE",
+   "SA",
+   "QA",
+   "KW",
+   "OM",
+   "BH",
+   "IL",
+   "JO",
+   "LB",
+   "TR",
+   "EG"
+  ],
+  "mena": [
+   "AE",
+   "SA",
+   "QA",
+   "KW",
+   "OM",
+   "BH",
+   "IL",
+   "JO",
+   "LB",
+   "EG",
+   "MA",
+   "TN"
+  ],
+  "gcc": [
+   "AE",
+   "SA",
+   "QA",
+   "KW",
+   "OM",
+   "BH"
+  ],
+  "gulf": [
+   "AE",
+   "SA",
+   "QA",
+   "KW",
+   "OM",
+   "BH"
+  ],
+  "americas": [
+   "US",
+   "CA",
+   "MX",
+   "BR",
+   "AR",
+   "CL",
+   "CO",
+   "PE",
+   "UY",
+   "CR"
+  ],
+  "north america": [
+   "US",
+   "CA",
+   "MX"
+  ],
+  "latam": [
+   "MX",
+   "BR",
+   "AR",
+   "CL",
+   "CO",
+   "PE",
+   "UY",
+   "CR"
+  ],
+  "latin america": [
+   "MX",
+   "BR",
+   "AR",
+   "CL",
+   "CO",
+   "PE",
+   "UY",
+   "CR"
+  ],
+  "south america": [
+   "BR",
+   "AR",
+   "CL",
+   "CO",
+   "PE",
+   "UY"
+  ]
+ },
+ "global_tokens": [
+  "worldwide",
+  "global",
+  "anywhere",
+  "international",
+  "any location",
+  "all locations"
+ ],
+ "remote_tokens": [
+  "remote",
+  "work from home",
+  "wfh",
+  "fully distributed",
+  "distributed",
+  "virtual",
+  "telecommute"
+ ],
+ "ambiguous_tokens": [
+  "multiple locations",
+  "various locations",
+  "flexible",
+  "hybrid",
+  "locations",
+  "tbd",
+  "to be determined",
+  "pan india",
+  "across india"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "_comment": "Run by BOTH tests/test_scrape_reliability.py and server/tests/jobFilter.test.js",
+ "cases": [
+  {
+   "text": "3+ years of experience in Python; 5+ years preferred",
+   "expected": 3
+  },
+  {
+   "text": "3+ years of building machine learning models for business",
+   "expected": 3
+  },
+  {
+   "text": "4+ years’ C++ Linux based development",
+   "expected": 4
+  },
+  {
+   "text": "Experience: 2–5 years as a Software Engineer",
+   "expected": 2
+  },
+  {
+   "text": "8+ years in a product or technical role",
+   "expected": 8
+  },
+  {
+   "text": "0-3 years, freshers welcome",
+   "expected": 0
+  },
+  {
+   "text": "PayPal has been revolutionizing commerce globally for more than 25 years",
+   "expected": null
+  },
+  {
+   "text": "For over 10 years of growth we have served customers",
+   "expected": null
+  },
+  {
+   "text": "A company with 10+ years of innovation",
+   "expected": null
+  },
+  {
+   "text": "Completed 3+ years of a bachelor's degree",
+   "expected": null
+  },
+  {
+   "text": "Founded 12 years ago",
+   "expected": null
+  },
+  {
+   "text": "We have 20 offices",
+   "expected": null
+  },
+  {
+   "text": "Doctorate (Academic) Degree and 0 years related work experience; Master's Level Degree and related work experience of 3 years; Bachelor's Level Degree and related work experience of 5 years",
+   "expected": 5
+  },
+  {
+   "text": "Bachelors + 2 years of related experience OR Masters + 0 years of related experience",
+   "expected": 2
+  },
+  {
+   "text": "MS + 0-2 years or BS + 1-3 years of experience",
+   "expected": 1
+  },
+  {
+   "text": "B.E./B.Tech/B.S. (or equivalent) with 2–4 years of relevant experience, or M.Tech/M.S. with 1–2 years",
+   "expected": 2
+  },
+  {
+   "text": "Bachelor's or Master's degree with 1-3 years of experience",
+   "expected": 1
+  },
+  {
+   "text": "New grads welcome. Bachelor's degree and 2+ years of experience OR Master's degree and 1+ year of experience",
+   "expected": 0
+  },
+  {
+   "text": "Bachelors + 0 years of previous experience",
+   "expected": 0
+  },
+  {
+   "text": "You will be able to own features. 3+ years of experience",
+   "expected": 3
+  },
+  {
+   "text": "Must have skills : Generative AI\nMinimum 7.5 year(s) of experience is required",
+   "expected": 7
+  },
+  {
+   "text": "Minimum 3 year(s) of experience is required\nExperience Required: 1–2 Years",
+   "expected": 3
+  },
+  {
+   "text": "Minimum 0-2 year(s) of experience is required",
+   "expected": 0
+  }
+ ]
+}

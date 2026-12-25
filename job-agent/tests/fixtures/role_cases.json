@@ -1,0 +1,397 @@
+{
+ "_comment": "Expected tiers from config/role_rules.json. Checked by tests/test_roles_fixture.py AND server/tests/jobFilter.test.js.",
+ "cases": [
+  {
+   "title": "WQBRAIN User Success Specialist",
+   "tier": "reject"
+  },
+  {
+   "title": "BRAIN Researcher",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Data Science Intern",
+   "tier": "core"
+  },
+  {
+   "title": "Strategic Account Management Specialist",
+   "tier": "reject"
+  },
+  {
+   "title": "Software Engineer Intern",
+   "tier": "core"
+  },
+  {
+   "title": "AI Application Engineer, Product Engineering (Fresh Grads)",
+   "tier": "core"
+  },
+  {
+   "title": "GTM Engineer - ABM, Advertising and Growth Marketing",
+   "tier": "reject"
+  },
+  {
+   "title": "Post-Doctoral AI Researcher (2 year Fixed-Term)",
+   "tier": "reject"
+  },
+  {
+   "title": "Solution Engineer - FS",
+   "tier": "reject"
+  },
+  {
+   "title": "Product Management INTERN",
+   "tier": "core"
+  },
+  {
+   "title": "Applied Sciences INTERN",
+   "tier": "core"
+  },
+  {
+   "title": "DFT Intern - 2027",
+   "tier": "reject"
+  },
+  {
+   "title": "GPU Compiler Intern",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Member of Technical Staff",
+   "tier": "core"
+  },
+  {
+   "title": "Staff Software Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Staff Engineer I",
+   "tier": "reject"
+  },
+  {
+   "title": "Quantitative Researcher",
+   "tier": "core"
+  },
+  {
+   "title": "Software Engineer - Customer Success Tools",
+   "tier": "core"
+  },
+  {
+   "title": "Sales Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Research Intern - MS/PhD",
+   "tier": "reject"
+  },
+  {
+   "title": "Software Engineer Intern (BS/MS/PhD)",
+   "tier": "core"
+  },
+  {
+   "title": "Data Engineer",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Machine Learning Engineer (L3)",
+   "tier": "core"
+  },
+  {
+   "title": "AI Resident, Cohort 2026",
+   "tier": "unknown"
+  },
+  {
+   "title": "Firmware Engineer",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Software Quality Engineer",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Product Analyst Intern",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Workplace Designer, APAC and India",
+   "tier": "reject"
+  },
+  {
+   "title": "Associate Counsel, Litigation",
+   "tier": "reject"
+  },
+  {
+   "title": "Python Software Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "Software Development Engineering (Embedded)",
+   "tier": "core"
+  },
+  {
+   "title": "AI Scientist",
+   "tier": "core"
+  },
+  {
+   "title": "Deep Learning Research Intern - Summer 2027",
+   "tier": "core"
+  },
+  {
+   "title": "Campus Recruiter, Machine Learning and Quantitative Research",
+   "tier": "reject"
+  },
+  {
+   "title": "Sr Outbound Product Manager Intern (MBA Summer 2027)",
+   "tier": "reject"
+  },
+  {
+   "title": "Inbound Product Manager (Masters Summer 2027)",
+   "tier": "reject"
+  },
+  {
+   "title": "Software Engineer Jobs in New York City",
+   "tier": "reject"
+  },
+  {
+   "title": "Quantitative Researcher - Experienced Hires",
+   "tier": "reject"
+  },
+  {
+   "title": "Software Engineer in Test 5 - Android Player",
+   "tier": "reject"
+  },
+  {
+   "title": "Junior Software Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "SDE 1",
+   "tier": "core"
+  },
+  {
+   "title": "Software Engineer II",
+   "tier": "reject"
+  },
+  {
+   "title": "Senior Data Scientist",
+   "tier": "reject"
+  },
+  {
+   "title": "HR Intern",
+   "tier": "reject"
+  },
+  {
+   "title": "Technical Support Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Frontend Developer",
+   "tier": "core"
+  },
+  {
+   "title": "Full Stack Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "Backend Engineer, Payments",
+   "tier": "core"
+  },
+  {
+   "title": "Associate Software Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "Graduate Engineer Trainee",
+   "tier": "core"
+  },
+  {
+   "title": "Engineering Intern",
+   "tier": "core"
+  },
+  {
+   "title": "Financial Analyst Intern",
+   "tier": "reject"
+  },
+  {
+   "title": "Account Executive",
+   "tier": "reject"
+  },
+  {
+   "title": "Customer Success Manager",
+   "tier": "reject"
+  },
+  {
+   "title": "Business Development Representative",
+   "tier": "reject"
+  },
+  {
+   "title": "Marketing Intern",
+   "tier": "reject"
+  },
+  {
+   "title": "ASIC Design Verification Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Mechanical Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Software Engineer, New Grad",
+   "tier": "core"
+  },
+  {
+   "title": "Machine Learning Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "Generative AI Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "LLM Research Intern",
+   "tier": "core"
+  },
+  {
+   "title": "Computer Vision Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "NLP Scientist",
+   "tier": "core"
+  },
+  {
+   "title": "Data Analyst",
+   "tier": "adjacent"
+  },
+  {
+   "title": "DevOps Engineer",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Cloud Engineer",
+   "tier": "adjacent"
+  },
+  {
+   "title": "Security Engineer Intern",
+   "tier": "core"
+  },
+  {
+   "title": "Embedded Software Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "Android Developer",
+   "tier": "core"
+  },
+  {
+   "title": "iOS Engineer",
+   "tier": "core"
+  },
+  {
+   "title": "React Developer",
+   "tier": "core"
+  },
+  {
+   "title": "Node.js Developer",
+   "tier": "core"
+  },
+  {
+   "title": "Product Manager",
+   "tier": "core"
+  },
+  {
+   "title": "Associate Product Manager",
+   "tier": "core"
+  },
+  {
+   "title": "Program Manager",
+   "tier": "reject"
+  },
+  {
+   "title": "Project Manager",
+   "tier": "reject"
+  },
+  {
+   "title": "Business Analyst",
+   "tier": "reject"
+  },
+  {
+   "title": "Consultant",
+   "tier": "reject"
+  },
+  {
+   "title": "Quantitative Trader",
+   "tier": "reject"
+  },
+  {
+   "title": "Quant Developer",
+   "tier": "core"
+  },
+  {
+   "title": "Research Scientist",
+   "tier": "core"
+  },
+  {
+   "title": "Applied Scientist II",
+   "tier": "reject"
+  },
+  {
+   "title": "Principal Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Engineering Manager",
+   "tier": "reject"
+  },
+  {
+   "title": "Director of Engineering",
+   "tier": "reject"
+  },
+  {
+   "title": "Lead Generation Intern",
+   "tier": "unknown"
+  },
+  {
+   "title": "114 AI & Machine Learning Jobs",
+   "tier": "reject"
+  },
+  {
+   "title": "Technical Leader - Software",
+   "tier": "reject"
+  },
+  {
+   "title": "SMTS Software Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Engineering Mgr",
+   "tier": "reject"
+  },
+  {
+   "title": "Analog Design Intern",
+   "tier": "reject"
+  },
+  {
+   "title": "RTL Design Engineer",
+   "tier": "reject"
+  },
+  {
+   "title": "Laboratory Technician",
+   "tier": "reject"
+  },
+  {
+   "title": "Software_Engineer_Intern",
+   "tier": "core"
+  },
+  {
+   "title": "2027 Campus Hire Engineer SW",
+   "tier": "core"
+  },
+  {
+   "title": "Associate Agentic Application Developer",
+   "tier": "core"
+  }
+ ]
+}

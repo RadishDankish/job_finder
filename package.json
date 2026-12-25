@@ -1,0 +1,12 @@
+{
+  "name": "careeros-job-finder-mern",
+  "version": "1.0.0",
+  "description": "Personal Job & Internship Discovery + Conversion OS (MERN Stack)",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && node index.js",
+    "sync": "node -e \"fetch('http://localhost:5000/api/bridge/sync-sqlite',{method:'POST'}).then(r=>r.json()).then(console.log)\""
+  }
+}

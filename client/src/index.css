@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Class-based dark mode (App toggles <html class="dark">) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* ---- De-clutter legacy views: calm the loud glow shadows, gradients and pulses ---- */
+[class*="shadow-indigo"], [class*="shadow-emerald"], [class*="shadow-purple"],
+[class*="shadow-sky"], [class*="shadow-rose"], [class*="shadow-amber"],
+[class*="shadow-red"], [class*="shadow-cyan"], [class*="shadow-violet"],
+[class*="shadow-blue"], [class*="shadow-fuchsia"], [class*="shadow-orange"] {
+  --tw-shadow-color: transparent !important;
+  box-shadow: none !important;
+}
+.animate-pulse { animation: none !important; }
+
+/* Slim scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.3); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.5); }
